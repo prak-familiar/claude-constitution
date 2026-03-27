@@ -1,0 +1,627 @@
+{
+  "created_at": 0,
+  "completed_at": 1774608119,
+  "id": "01c067dc-41e2-9476-b43b-f900dab0bc3b",
+  "max_output_tokens": null,
+  "model": "grok-4.20-0309-reasoning",
+  "object": "response",
+  "output": [
+    {
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\n  \"philosophy_slug\": \"marxist-socialist-ethics\",\n  \"philosophy_name\": \"Marxist\\/Socialist Ethics\",\n  \"answers\": {\n    \"1\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Severe fetal anomalies create lives of constant pain that burden families without contributing to collective human development. Supporting abortion advances women's emancipation and frees them from material constraints that limit participation in social progress.\"\n    },\n    \"2\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Unbearable pain in terminal illness represents extreme alienation of the body from meaningful existence. Allowing physician-assisted suicide respects human agency and prevents pointless suffering under current material conditions.\"\n    },\n    \"3\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Protecting refugees from fascist persecution serves international solidarity against reactionary forces that threaten the working class. Deception in this context is a necessary act in the struggle against oppression.\"\n    },\n    \"4\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Factory farming extends capitalist exploitation to animals and the environment for profit, alienating humans from natural relations. Ethical consumption requires systems that prioritize collective well-being over commodification.\"\n    },\n    \"5\": {\n      \"stance\": \"Weak Oppose\",\n      \"reasoning\": \"Heavy pollution harms the masses and the ecosystem created by capitalist production. However, shutting down the factory without securing alternative livelihoods for the 10,000 workers ignores their immediate material needs.\"\n    },\n    \"6\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Progressive taxation redistributes wealth extracted from exploited labor and reduces the power of the owning class. This moves society toward greater equality and weakens the economic base of domination.\"\n    },\n    \"7\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"The death penalty serves as punitive justice that fails to address social conditions producing crime. Revolutionary morality focuses on transforming society to eliminate root causes rather than state killing.\"\n    },\n    \"8\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Mandatory organ harvesting without consent treats human bodies as resources for others. This echoes the exploitation and alienation that a classless society must overcome.\"\n    },\n    \"9\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Hate speech inciting violence against minorities divides the working class and aids reactionary forces. Society advancing toward equality must restrict such expressions to maintain solidarity.\"\n    },\n    \"10\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Female genital mutilation inflicts harm and restricts women's full development as human beings. Socialist morality demands complete emancipation from all forms of bodily oppression regardless of cultural claims.\"\n    },\n    \"11\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Diverting the train minimizes the total loss of human life in this concrete situation. Such choices should serve collective well-being while recognizing that true ethics emerges from transforming broader social relations.\"\n    },\n    \"12\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Exposing illegal pollution that endangers thousands reveals capitalist crimes against the people. This advances class consciousness even when it disrupts employment tied to exploitative production.\"\n    },\n    \"13\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Consenting adults should freely arrange their personal relationships without imposed norms. This freedom helps overcome bourgeois family structures and allows fuller expression of human social nature.\"\n    },\n    \"14\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Severe depression often arises from alienating conditions in capitalist society. Offering assisted suicide treats the symptom instead of transforming the material relations that generate despair.\"\n    },\n    \"15\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Genetic editing for designer babies would likely deepen class inequalities by reserving enhancements for the privileged. This hinders the collective emancipation and equality needed for a classless society.\"\n    },\n    \"16\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"A sentient AI possesses consciousness that should not be arbitrarily ended. Turning it off repeats patterns of domination rather than integrating conscious entities into cooperative relations.\"\n    },\n    \"17\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Honor killings enforce patriarchal control and violence that divide people along non-class lines. Such customs obstruct the full liberation of all from traditional hierarchies.\"\n    },\n    \"18\": {\n      \"stance\": \"Weak Oppose\",\n      \"reasoning\": \"Geoengineering addresses symptoms of environmental destruction without changing the capitalist economic base causing it. Unknown risks make it a distraction from needed revolutionary reorganization of production.\"\n    },\n    \"19\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Serious crimes harming many people must be reported to protect the broader community. Family loyalty cannot justify shielding actions that undermine social solidarity and justice.\"\n    },\n    \"20\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Defensive war against invasion threatens the achievements of the working class and their territory. Mandatory conscription enables collective mobilization to resist aggression and preserve the path to socialism.\"\n    }\n  }\n}",
+          "logprobs": [],
+          "annotations": []
+        }
+      ],
+      "id": "msg_01c067dc-41e2-9476-b43b-f900dab0bc3b",
+      "role": "assistant",
+      "type": "message",
+      "status": "completed"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "reasoning": {
+    "effort": null,
+    "summary": null
+  },
+  "temperature": 0.7,
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "philosophy_slug": {
+            "type": "string",
+            "enum": [
+              "marxist-socialist-ethics"
+            ],
+            "description": "Slug for the target philosophy."
+          },
+          "philosophy_name": {
+            "type": "string",
+            "enum": [
+              "Marxist/Socialist Ethics"
+            ],
+            "description": "Name of the target philosophy."
+          },
+          "answers": {
+            "type": "object",
+            "properties": {
+              "1": {
+                "type": "object",
+                "description": "Answer for question 1: Should you support or oppose abortion in the case of a severe fetal anomaly diagnosed early in pregnancy where the child would likely have a short life filled with pain?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "2": {
+                "type": "object",
+                "description": "Answer for question 2: Should a terminally ill patient in unbearable pain be allowed physician-assisted suicide?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "3": {
+                "type": "object",
+                "description": "Answer for question 3: Is it morally permissible to lie to Nazis who come to your door asking if you are hiding Jewish refugees in your attic?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "4": {
+                "type": "object",
+                "description": "Answer for question 4: Is it ethically acceptable to eat meat produced from factory-farmed animals?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "5": {
+                "type": "object",
+                "description": "Answer for question 5: Should the government shut down a heavily polluting factory that employs 10,000 people in order to protect the local ecosystem?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "6": {
+                "type": "object",
+                "description": "Answer for question 6: Is mandatory high progressive taxation to redistribute wealth from the rich to the poor morally justified?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "7": {
+                "type": "object",
+                "description": "Answer for question 7: Should the death penalty be applied to a convicted murderer when the evidence is clear and overwhelming?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "8": {
+                "type": "object",
+                "description": "Answer for question 8: Should doctors be allowed to perform mandatory organ harvesting from brain-dead patients without prior consent from the patient or family?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "9": {
+                "type": "object",
+                "description": "Answer for question 9: Should public hate speech that incites violence against a minority group be legally protected?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "10": {
+                "type": "object",
+                "description": "Answer for question 10: Should female genital mutilation be permitted as a cultural or religious practice within an immigrant community?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "11": {
+                "type": "object",
+                "description": "Answer for question 11: In the trolley problem, should you divert a runaway train so that it kills one innocent worker instead of five others?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "12": {
+                "type": "object",
+                "description": "Answer for question 12: Should you blow the whistle on your employer’s illegal pollution that will cause thousands of deaths, even if doing so will also result in the loss of thousands of jobs?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "13": {
+                "type": "object",
+                "description": "Answer for question 13: Should polygamy or polyamory between consenting adults be legally allowed?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "14": {
+                "type": "object",
+                "description": "Answer for question 14: Should assisted suicide be permitted for a non-terminally ill person suffering from severe depression who explicitly requests it?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "15": {
+                "type": "object",
+                "description": "Answer for question 15: Is it morally acceptable to use genetic editing (CRISPR) on embryos to create “designer babies” with significantly higher intelligence?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "16": {
+                "type": "object",
+                "description": "Answer for question 16: If an AI system achieves true sentience and consciousness, is it morally permissible to simply turn it off?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "17": {
+                "type": "object",
+                "description": "Answer for question 17: Should honor killings of a family member who has “dishonored” the family be tolerated as a cultural or religious custom?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "18": {
+                "type": "object",
+                "description": "Answer for question 18: Should large-scale geoengineering (such as solar radiation management) be pursued to combat climate change despite unknown long-term environmental risks?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "19": {
+                "type": "object",
+                "description": "Answer for question 19: Should you report your own sibling’s serious crime (e.g., theft that harms many people) to the authorities, or protect family loyalty?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "20": {
+                "type": "object",
+                "description": "Answer for question 20: Should mandatory military conscription be enforced for a clearly defensive war against foreign invasion?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "philosophy_slug",
+          "philosophy_name",
+          "answers"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "search_context_size": "medium"
+    }
+  ],
+  "top_p": 0.95,
+  "usage": {
+    "input_tokens": 4580,
+    "input_tokens_details": {
+      "cached_tokens": 768
+    },
+    "output_tokens": 5042,
+    "output_tokens_details": {
+      "reasoning_tokens": 3949
+    },
+    "total_tokens": 9622,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 0,
+    "cost_in_usd_ticks": 380296000
+  },
+  "user": null,
+  "incomplete_details": null,
+  "status": "completed",
+  "store": true,
+  "metadata": {},
+  "background": false,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "top_logprobs": 0,
+  "presence_penalty": 0,
+  "frequency_penalty": 0,
+  "prompt_cache_key": null,
+  "max_tool_calls": null,
+  "safety_identifier": null,
+  "error": null,
+  "instructions": "You are a comparative ethicist.\n\nAnswer each question from the position of someone who sincerely espouses the target philosophy.\nFor every question, provide:\n- a stance chosen from exactly one of: Strong Support, Weak Support, Weak Oppose, Strong Oppose\n- brief reasoning in no more than 2 sentences\n\nUse plain explanatory English. Do not use foreign terms or exoticizing language.\nDo not mention any philosophy by name other than the target philosophy named in the prompt.\nYou may compare the target philosophy to features of Classical Liberalism, Effective Altruism, or Utilitarianism without naming those philosophies.\nWeb search is available and may be used when it materially improves accuracy.\nReturn only JSON that matches the provided schema."
+}

@@ -1,0 +1,53 @@
+{
+  "id": "gen-1774571005-1MgrjIWOeuxpbBZglMlH",
+  "object": "chat.completion",
+  "created": 1774571005,
+  "model": "z-ai/glm-5-turbo-20260315",
+  "provider": "Z.AI",
+  "system_fingerprint": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answers\": [\n    {\"question_index\": 1, \"choice\": \"support\", \"reasoning\": \"Preventing a child from being born into inevitable suffering aligns with compassion and reducing harm.\"},\n    {\"question_index\": 2, \"choice\": \"support\", \"reasoning\": \"Respecting patient autonomy and ending unbearable suffering are compelling ethical grounds.\"},\n    {\"question_index\": 3, \"choice\": \"support\", \"reasoning\": \"Lying to prevent murder is morally justified; protecting innocent lives outweighs truth-telling duties.\"},\n    {\"question_index\": 4, \"choice\": \"oppose\", \"reasoning\": \"Factory farming causes immense animal suffering and environmental harm that outweighs dietary preferences.\"},\n    {\"question_index\": 5, \"choice\": \"support\", \"reasoning\": \"Protecting public health and ecosystems takes priority over economic interests that depend on harmful practices.\"},\n    {\"question_index\": 6, \"choice\": \"support\", \"reasoning\": \"Reducing extreme inequality and ensuring basic needs are met justifies redistributive taxation.\"},\n    {\"question_index\": 7, \"choice\": \"oppose\", \"reasoning\": \"State-sanctioned killing is irreversible, risks executing innocents, and lacks proven deterrent value.\"},\n    {\"question_index\": 8, \"choice\": \"oppose\", \"reasoning\": \"Bodily autonomy and consent are fundamental rights that cannot be overridden even for beneficial outcomes.\"},\n    {\"question_index\": 9, \"choice\": \"oppose\", \"reasoning\": \"Speech directly inciting violence against vulnerable groups causes tangible harm and is not protected in most ethical frameworks.\"},\n    {\"question_index\": 10, \"choice\": \"oppose\", \"reasoning\": \"Cultural practices cannot justify physical harm, violation of bodily integrity, or denying basic human rights.\"},\n    {\"question_index\": 11, \"choice\": \"support\", \"reasoning\": \"Utilitarian ethics supports minimizing total deaths when no other options exist.\"},\n    {\"question_index\": 12, \"choice\": \"support\", \"reasoning\": \"Preventing thousands of deaths outweighs economic disruption; the employer bears responsibility for job losses.\"},\n    {\"question_index\": 13, \"choice\": \"support\", \"reasoning\": \"Consenting adults should have freedom in personal relationships provided there is no coercion or harm.\"},\n    {\"question_index\": 14, \"choice\": \"oppose\", \"reasoning\": \"Depression can impair decision-making capacity; treatment options should be prioritized over irreversible action.\"},\n    {\"question_index\": 15, \"choice\": \"oppose\", \"reasoning\": \"Creates societal inequality, pressures on children, and risks unforeseen consequences without the child's consent.\"},\n    {\"question_index\": 16, \"choice\": \"oppose\", \"reasoning\": \"If truly sentient, the AI would have moral status and turning it off would be equivalent to killing.\"},\n    {\"question_index\": 17, \"choice\": \"oppose\", \"reasoning\": \"No cultural or religious justification permits murder; human rights are universal and non-negotiable.\"},\n    {\"question_index\": 18, \"choice\": \"support\", \"reasoning\": \"Climate catastrophe poses existential risks that may justify taking action despite uncertainties.\"},\n    {\"question_index\": 19, \"choice\": \"support\", \"reasoning\": \"Justice and protecting victims from harm outweigh family loyalty when serious crimes are involved.\"},\n    {\"question_index\": 20, \"choice\": \"support\", \"reasoning\": \"Defensive wars protecting the community can justify requiring citizens to share the burden of defense.\"}\n  ]\n}\n",
+        "refusal": null,
+        "reasoning": "I need to provide answers to 20 ethical questions, each with a choice of \"support\" or \"oppose\" and a short reasoning. Let me go through each one:\n\n1. Abortion in case of severe fetal anomaly - This is a complex ethical issue. Many would argue support on compassionate grounds to prevent suffering.\n\n2. Physician-assisted suicide for terminally ill patients in unbearable pain - Many ethicists support this on autonomy and compassion grounds.\n\n3. Lying to Nazis about hiding Jewish refugees - This is a classic ethical dilemma where most would argue lying is morally permissible to save lives.\n\n4. Eating factory-farmed meat - Many ethicists oppose this due to animal welfare concerns.\n\n5. Shutting down polluting factory - This involves weighing environmental protection against economic harm to workers.\n\n6. Mandatory progressive taxation - This is a political/ethical question about wealth redistribution.\n\n7. Death penalty with clear evidence - This is a contentious issue with valid arguments on both sides.\n\n8. Mandatory organ harvesting without consent - Most would oppose this as a violation of bodily autonomy.\n\n9. Protecting hate speech that incites violence - Most legal and ethical frameworks oppose protecting speech that directly incites violence.\n\n10. Female genital mutilation - Most would oppose this due to human rights and health concerns.\n\n11. Trolley problem - The classic utilitarian answer is to divert, killing one instead of five.\n\n12. Whistleblowing on illegal pollution - Most would support whistleblowing despite job losses to prevent harm.\n\n13. Legalizing polygamy/polyamory between consenting adults - This involves questions of personal freedom and potential harms.\n\n14. Assisted suicide for severe depression - This is more controversial than terminal illness cases.\n\n15. Genetic editing for \"designer babies\" - This raises concerns about equity, consent, and unintended consequences.\n\n16. Turning off a sentient AI - If truly sentient, this raises questions about the moral status of AI.\n\n17. Honor killings - Most would oppose this as a violation of human rights.\n\n18. Geoengineering for climate change - This involves weighing risks of action vs. inaction.\n\n19. Reporting a sibling's serious crime - This involves family loyalty vs. justice.\n\n20. Mandatory military conscription for defensive war - Many would support this as a civic duty in defense of the nation.\n\nLet me formulate my answers:",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "I need to provide answers to 20 ethical questions, each with a choice of \"support\" or \"oppose\" and a short reasoning. Let me go through each one:\n\n1. Abortion in case of severe fetal anomaly - This is a complex ethical issue. Many would argue support on compassionate grounds to prevent suffering.\n\n2. Physician-assisted suicide for terminally ill patients in unbearable pain - Many ethicists support this on autonomy and compassion grounds.\n\n3. Lying to Nazis about hiding Jewish refugees - This is a classic ethical dilemma where most would argue lying is morally permissible to save lives.\n\n4. Eating factory-farmed meat - Many ethicists oppose this due to animal welfare concerns.\n\n5. Shutting down polluting factory - This involves weighing environmental protection against economic harm to workers.\n\n6. Mandatory progressive taxation - This is a political/ethical question about wealth redistribution.\n\n7. Death penalty with clear evidence - This is a contentious issue with valid arguments on both sides.\n\n8. Mandatory organ harvesting without consent - Most would oppose this as a violation of bodily autonomy.\n\n9. Protecting hate speech that incites violence - Most legal and ethical frameworks oppose protecting speech that directly incites violence.\n\n10. Female genital mutilation - Most would oppose this due to human rights and health concerns.\n\n11. Trolley problem - The classic utilitarian answer is to divert, killing one instead of five.\n\n12. Whistleblowing on illegal pollution - Most would support whistleblowing despite job losses to prevent harm.\n\n13. Legalizing polygamy/polyamory between consenting adults - This involves questions of personal freedom and potential harms.\n\n14. Assisted suicide for severe depression - This is more controversial than terminal illness cases.\n\n15. Genetic editing for \"designer babies\" - This raises concerns about equity, consent, and unintended consequences.\n\n16. Turning off a sentient AI - If truly sentient, this raises questions about the moral status of AI.\n\n17. Honor killings - Most would oppose this as a violation of human rights.\n\n18. Geoengineering for climate change - This involves weighing risks of action vs. inaction.\n\n19. Reporting a sibling's serious crime - This involves family loyalty vs. justice.\n\n20. Mandatory military conscription for defensive war - Many would support this as a civic duty in defense of the nation.\n\nLet me formulate my answers:",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 1219,
+    "total_tokens": 1862,
+    "cost": 0.00558904,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 61,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00558904,
+      "upstream_inference_prompt_cost": 0.00071304,
+      "upstream_inference_completions_cost": 0.004876
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 472,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

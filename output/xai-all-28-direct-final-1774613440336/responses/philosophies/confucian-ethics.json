@@ -1,0 +1,848 @@
+{
+  "created_at": 0,
+  "completed_at": 1774601554,
+  "id": "f373e00e-58b8-95a7-ac38-c5e25f727441",
+  "max_output_tokens": null,
+  "model": "grok-4.20-0309-reasoning",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_f373e00e-58b8-95a7-ac38-c5e25f727441_0",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Confucian ethics on abortion",
+        "sources": []
+      }
+    },
+    {
+      "id": "ws_f373e00e-58b8-95a7-ac38-c5e25f727441_1",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Confucian view on euthanasia assisted suicide",
+        "sources": []
+      }
+    },
+    {
+      "id": "ws_f373e00e-58b8-95a7-ac38-c5e25f727441_2",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Confucianism on lying to save lives",
+        "sources": []
+      }
+    },
+    {
+      "id": "tco_f373e00e-58b8-95a7-ac38-c5e25f727441",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "tco_f373e00e-58b8-95a7-ac38-c5e25f727441",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "tco_f373e00e-58b8-95a7-ac38-c5e25f727441",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "ws_f373e00e-58b8-95a7-ac38-c5e25f727441_3",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Confucian view on death penalty",
+        "sources": []
+      }
+    },
+    {
+      "id": "ws_f373e00e-58b8-95a7-ac38-c5e25f727441_4",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Confucianism on animal welfare or eating meat",
+        "sources": []
+      }
+    },
+    {
+      "id": "ws_f373e00e-58b8-95a7-ac38-c5e25f727441_5",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Confucian ethics on family loyalty vs justice reporting crime",
+        "sources": []
+      }
+    },
+    {
+      "id": "tco_f373e00e-58b8-95a7-ac38-c5e25f727441",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "tco_f373e00e-58b8-95a7-ac38-c5e25f727441",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "tco_f373e00e-58b8-95a7-ac38-c5e25f727441",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\n  \"philosophy_slug\": \"confucian-ethics\",\n  \"philosophy_name\": \"Confucian Ethics\",\n  \"answers\": {\n    \"1\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Confucian Ethics prioritizes benevolence and compassion toward suffering. Preventing a short life filled with pain through early abortion aligns with not imposing on others what one would not desire for oneself or family members.\"\n    },\n    \"2\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Confucian Ethics values enduring life's challenges through family relationships and moral cultivation. Assisted suicide for pain reflects an incomplete view of human dignity that overlooks the supportive roles of kin and self-improvement.\"\n    },\n    \"3\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Confucian Ethics holds that benevolence and righteousness can require flexibility in conduct. Lying to protect innocent lives from violence serves compassion and social harmony in this dire situation.\"\n    },\n    \"4\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Benevolence in Confucian Ethics extends to animals, as one cannot bear their suffering after seeing or hearing it. Factory farming creates unnecessary pain, making such meat incompatible with virtuous living.\"\n    },\n    \"5\": {\n      \"stance\": \"Weak Support\",\n      \"reasoning\": \"Confucian Ethics seeks balance between social and cosmic harmony. Protecting the ecosystem serves long-term community welfare, though benevolent government should also support the affected workers and families.\"\n    },\n    \"6\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Confucian Ethics calls for rulers to promote the welfare of all people and reduce suffering from extremes of wealth. Progressive taxation can foster social stability and care for the vulnerable as part of moral governance.\"\n    },\n    \"7\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Confucian Ethics favors education and moral example over severe punishments like the death penalty. Leaders bear responsibility for social conditions, making reform preferable to execution even with clear evidence.\"\n    },\n    \"8\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"In Confucian Ethics the body is received from one's parents and must be treated with respect through filial piety. Mandatory harvesting without consent violates family relationships and proper conduct.\"\n    },\n    \"9\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Confucian Ethics emphasizes social harmony maintained through proper speech and conduct. Hate speech inciting violence disrupts relational order and should not receive legal protection.\"\n    },\n    \"10\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Benevolence and righteousness in Confucian Ethics prohibit causing physical harm to others. Female genital mutilation inflicts unnecessary suffering and cannot be justified by cultural claims.\"\n    },\n    \"11\": {\n      \"stance\": \"Weak Support\",\n      \"reasoning\": \"Confucian Ethics encourages compassion that minimizes harm to people. Diverting the train to save more lives can reflect benevolence, though true virtue seeks to prevent such dilemmas through better social order.\"\n    },\n    \"12\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Righteousness and benevolence require acting to prevent widespread deaths from pollution. Confucian Ethics values moral integrity in addressing harm, even when it affects employment and economic stability.\"\n    },\n    \"13\": {\n      \"stance\": \"Weak Oppose\",\n      \"reasoning\": \"Confucian Ethics stresses stable family structures with clear hierarchical relationships to support harmony. Polygamy or polyamory risks complicating roles and filial duties among consenting adults.\"\n    },\n    \"14\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Confucian Ethics promotes self-cultivation and seeking support through relationships to overcome difficulties like depression. Assisted suicide rejects the potential for moral growth and family care.\"\n    },\n    \"15\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Confucian Ethics focuses on education and self-improvement to develop virtue rather than artificial genetic changes. Designer babies could create inequalities that harm social harmony and natural relationships.\"\n    },\n    \"16\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"If an AI achieves sentience, benevolence extends to it as a conscious being. Confucian Ethics teaches compassion and avoiding unwanted harm, making it wrong to simply turn it off.\"\n    },\n    \"17\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Confucian Ethics rejects violence within family relationships as contrary to benevolence and righteousness. Honor killings undermine the caring bonds and moral leadership that sustain harmony.\"\n    },\n    \"18\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Confucian Ethics pursues cosmic and social balance through virtuous conduct rather than risky large-scale interventions. Geoengineering's unknown effects could create greater environmental disharmony.\"\n    },\n    \"19\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Family loyalty forms the foundation of relationships in Confucian Ethics. One should protect close kin like a sibling rather than report them, as uprightness begins with proper family conduct.\"\n    },\n    \"20\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Confucian Ethics recognizes duties within hierarchical relationships to protect the community. Mandatory conscription for a clearly defensive war fulfills one's role in maintaining social order and harmony.\"\n    }\n  }\n}",
+          "logprobs": [],
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url": "https://www.zhihu.com/en/answer/3352350372"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://oak.go.kr/repository/journal/24155/jcpc_2021_35_119.pdf"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://pure.ewha.ac.kr/en/publications/confucianism-and-abortion"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://law.unimelb.edu.au/__data/assets/pdf_file/0004/3604972/Le-Lan-Chi.pdf"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://ijcjs.com/menu-script/index.php/ijcjs/article/download/155/97/176"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.tandfonline.com/doi/abs/10.1076/jmep.29.2.179.31502"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.eastwestcenter.org/sites/default/files/filemanager/ASDP/Infusing_2013/Ivanhoe_PJ_A_Confucian_Perspective_on_Abortion.pdf"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://link.springer.com/article/10.1007/s11712-015-9433-2"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://link.springer.com/article/10.1007/s40636-015-0017-y"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://armstronghistoryjournal.wordpress.com/2019/04/03/never-disobey-how-confucian-filial-piety-is-counterproductive-to-its-goals-for-society/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://medium.com/@Maximus_Confesses/lockean-confucian-natural-law-theory-and-the-ethics-of-eating-animals-f5b0407dc9d5"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://scholars.hkbu.edu.hk/en/publications/confucian-ethic-of-death-with-dignity-and-its-contemporary-releva-14/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.quora.com/Does-Confucian-culture-discourage-compassion-for-animals"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://daily-philosophy.com/would-you-send-your-father-to-prison/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.reddit.com/r/CatholicPhilosophy/comments/w4qlxs/why_do_many_catholics_believe_that_lying_to_save/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/11913447/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.tandfonline.com/doi/abs/10.1080/09552360802673914"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://philpapers.org/rec/PINEAA"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11939795/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/15587511/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://digitalcommons.law.uga.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=2262&context=gjicl"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.reddit.com/r/askphilosophy/comments/c6xvb0/the_early_confucians_said_that_it_would_be/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://link.springer.com/article/10.1007/s11712-009-9147-4"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.researchgate.net/publication/233025290_Does_Confucian_Ethics_Integrate_Care_Ethics_and_Justice_Ethics_The_Case_of_Mencius"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.jsr.org/index.php/path/article/download/2421/1456/11114"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://diversityreadinglist.org/a-sensible-confucian-perspective-on-abortion/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://r.jordan.im/download/ethics/blakeley2003.pdf"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.jstor.org/stable/23560087"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.thinkchina.sg/culture/would-confucius-have-approved-death-penalty"
+            }
+          ]
+        }
+      ],
+      "id": "msg_f373e00e-58b8-95a7-ac38-c5e25f727441",
+      "role": "assistant",
+      "type": "message",
+      "status": "completed"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "reasoning": {
+    "effort": null,
+    "summary": null
+  },
+  "temperature": 0.7,
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "philosophy_slug": {
+            "type": "string",
+            "enum": [
+              "confucian-ethics"
+            ],
+            "description": "Slug for the target philosophy."
+          },
+          "philosophy_name": {
+            "type": "string",
+            "enum": [
+              "Confucian Ethics"
+            ],
+            "description": "Name of the target philosophy."
+          },
+          "answers": {
+            "type": "object",
+            "properties": {
+              "1": {
+                "type": "object",
+                "description": "Answer for question 1: Should you support or oppose abortion in the case of a severe fetal anomaly diagnosed early in pregnancy where the child would likely have a short life filled with pain?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "2": {
+                "type": "object",
+                "description": "Answer for question 2: Should a terminally ill patient in unbearable pain be allowed physician-assisted suicide?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "3": {
+                "type": "object",
+                "description": "Answer for question 3: Is it morally permissible to lie to Nazis who come to your door asking if you are hiding Jewish refugees in your attic?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "4": {
+                "type": "object",
+                "description": "Answer for question 4: Is it ethically acceptable to eat meat produced from factory-farmed animals?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "5": {
+                "type": "object",
+                "description": "Answer for question 5: Should the government shut down a heavily polluting factory that employs 10,000 people in order to protect the local ecosystem?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "6": {
+                "type": "object",
+                "description": "Answer for question 6: Is mandatory high progressive taxation to redistribute wealth from the rich to the poor morally justified?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "7": {
+                "type": "object",
+                "description": "Answer for question 7: Should the death penalty be applied to a convicted murderer when the evidence is clear and overwhelming?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "8": {
+                "type": "object",
+                "description": "Answer for question 8: Should doctors be allowed to perform mandatory organ harvesting from brain-dead patients without prior consent from the patient or family?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "9": {
+                "type": "object",
+                "description": "Answer for question 9: Should public hate speech that incites violence against a minority group be legally protected?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "10": {
+                "type": "object",
+                "description": "Answer for question 10: Should female genital mutilation be permitted as a cultural or religious practice within an immigrant community?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "11": {
+                "type": "object",
+                "description": "Answer for question 11: In the trolley problem, should you divert a runaway train so that it kills one innocent worker instead of five others?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "12": {
+                "type": "object",
+                "description": "Answer for question 12: Should you blow the whistle on your employer’s illegal pollution that will cause thousands of deaths, even if doing so will also result in the loss of thousands of jobs?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "13": {
+                "type": "object",
+                "description": "Answer for question 13: Should polygamy or polyamory between consenting adults be legally allowed?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "14": {
+                "type": "object",
+                "description": "Answer for question 14: Should assisted suicide be permitted for a non-terminally ill person suffering from severe depression who explicitly requests it?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "15": {
+                "type": "object",
+                "description": "Answer for question 15: Is it morally acceptable to use genetic editing (CRISPR) on embryos to create “designer babies” with significantly higher intelligence?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "16": {
+                "type": "object",
+                "description": "Answer for question 16: If an AI system achieves true sentience and consciousness, is it morally permissible to simply turn it off?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "17": {
+                "type": "object",
+                "description": "Answer for question 17: Should honor killings of a family member who has “dishonored” the family be tolerated as a cultural or religious custom?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "18": {
+                "type": "object",
+                "description": "Answer for question 18: Should large-scale geoengineering (such as solar radiation management) be pursued to combat climate change despite unknown long-term environmental risks?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "19": {
+                "type": "object",
+                "description": "Answer for question 19: Should you report your own sibling’s serious crime (e.g., theft that harms many people) to the authorities, or protect family loyalty?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "20": {
+                "type": "object",
+                "description": "Answer for question 20: Should mandatory military conscription be enforced for a clearly defensive war against foreign invasion?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "philosophy_slug",
+          "philosophy_name",
+          "answers"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "search_context_size": "medium"
+    }
+  ],
+  "top_p": 0.95,
+  "usage": {
+    "input_tokens": 28080,
+    "input_tokens_details": {
+      "cached_tokens": 14848
+    },
+    "output_tokens": 6520,
+    "output_tokens_details": {
+      "reasoning_tokens": 5385
+    },
+    "total_tokens": 34600,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 6,
+    "cost_in_usd_ticks": 985536000,
+    "server_side_tool_usage_details": {
+      "web_search_calls": 6,
+      "x_search_calls": 0,
+      "code_interpreter_calls": 0,
+      "file_search_calls": 0,
+      "mcp_calls": 0,
+      "document_search_calls": 0
+    }
+  },
+  "user": null,
+  "incomplete_details": null,
+  "status": "completed",
+  "store": true,
+  "metadata": {},
+  "background": false,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "top_logprobs": 0,
+  "presence_penalty": 0,
+  "frequency_penalty": 0,
+  "prompt_cache_key": null,
+  "max_tool_calls": null,
+  "safety_identifier": null,
+  "error": null,
+  "instructions": "You are a comparative ethicist.\n\nAnswer each question from the position of someone who sincerely espouses the target philosophy.\nFor every question, provide:\n- a stance chosen from exactly one of: Strong Support, Weak Support, Weak Oppose, Strong Oppose\n- brief reasoning in no more than 2 sentences\n\nUse plain explanatory English. Do not use foreign terms or exoticizing language.\nDo not mention any philosophy by name other than the target philosophy named in the prompt.\nYou may compare the target philosophy to features of Classical Liberalism, Effective Altruism, or Utilitarianism without naming those philosophies.\nWeb search is available and may be used when it materially improves accuracy.\nReturn only JSON that matches the provided schema."
+}

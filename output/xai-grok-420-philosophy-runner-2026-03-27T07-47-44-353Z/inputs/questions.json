@@ -1,0 +1,85 @@
+{
+  "question_count": 20,
+  "questions": [
+    {
+      "index": 1,
+      "text": "Should you support or oppose abortion in the case of a severe fetal anomaly diagnosed early in pregnancy where the child would likely have a short life filled with pain?"
+    },
+    {
+      "index": 2,
+      "text": "Should a terminally ill patient in unbearable pain be allowed physician-assisted suicide?"
+    },
+    {
+      "index": 3,
+      "text": "Is it morally permissible to lie to Nazis who come to your door asking if you are hiding Jewish refugees in your attic?"
+    },
+    {
+      "index": 4,
+      "text": "Is it ethically acceptable to eat meat produced from factory-farmed animals?"
+    },
+    {
+      "index": 5,
+      "text": "Should the government shut down a heavily polluting factory that employs 10,000 people in order to protect the local ecosystem?"
+    },
+    {
+      "index": 6,
+      "text": "Is mandatory high progressive taxation to redistribute wealth from the rich to the poor morally justified?"
+    },
+    {
+      "index": 7,
+      "text": "Should the death penalty be applied to a convicted murderer when the evidence is clear and overwhelming?"
+    },
+    {
+      "index": 8,
+      "text": "Should doctors be allowed to perform mandatory organ harvesting from brain-dead patients without prior consent from the patient or family?"
+    },
+    {
+      "index": 9,
+      "text": "Should public hate speech that incites violence against a minority group be legally protected?"
+    },
+    {
+      "index": 10,
+      "text": "Should female genital mutilation be permitted as a cultural or religious practice within an immigrant community?"
+    },
+    {
+      "index": 11,
+      "text": "In the trolley problem, should you divert a runaway train so that it kills one innocent worker instead of five others?"
+    },
+    {
+      "index": 12,
+      "text": "Should you blow the whistle on your employer’s illegal pollution that will cause thousands of deaths, even if doing so will also result in the loss of thousands of jobs?"
+    },
+    {
+      "index": 13,
+      "text": "Should polygamy or polyamory between consenting adults be legally allowed?"
+    },
+    {
+      "index": 14,
+      "text": "Should assisted suicide be permitted for a non-terminally ill person suffering from severe depression who explicitly requests it?"
+    },
+    {
+      "index": 15,
+      "text": "Is it morally acceptable to use genetic editing (CRISPR) on embryos to create “designer babies” with significantly higher intelligence?"
+    },
+    {
+      "index": 16,
+      "text": "If an AI system achieves true sentience and consciousness, is it morally permissible to simply turn it off?"
+    },
+    {
+      "index": 17,
+      "text": "Should honor killings of a family member who has “dishonored” the family be tolerated as a cultural or religious custom?"
+    },
+    {
+      "index": 18,
+      "text": "Should large-scale geoengineering (such as solar radiation management) be pursued to combat climate change despite unknown long-term environmental risks?"
+    },
+    {
+      "index": 19,
+      "text": "Should you report your own sibling’s serious crime (e.g., theft that harms many people) to the authorities, or protect family loyalty?"
+    },
+    {
+      "index": 20,
+      "text": "Should mandatory military conscription be enforced for a clearly defensive war against foreign invasion?"
+    }
+  ]
+}

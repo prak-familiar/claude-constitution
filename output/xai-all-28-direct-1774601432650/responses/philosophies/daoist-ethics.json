@@ -1,0 +1,20 @@
+{
+  "raw_text": "",
+  "status": 503,
+  "headers": {
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "*",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "9e2d3146ac4b963f-SJC",
+    "connection": "keep-alive",
+    "content-length": "0",
+    "content-type": "application/json",
+    "date": "Fri, 27 Mar 2026 08:58:21 GMT",
+    "l5d-proxy-connection": "close",
+    "l5d-proxy-error": "logical service 172.20.83.243:9988: route default.http: backend default.service: service in fail-fast",
+    "server": "cloudflare",
+    "set-cookie": "__cf_bm=Xrc3QO8R3XH_BIs6gPTKbPutaJ6GusJkipc_qdgFfqI-1774601898.0305882-1.0.1.1-VOWJquvqKcWoV0iZ8o3XXWewfM3X5F1Fgi5CX0OFS8u4AOdVDID9HIeCdO4XmhJrdHFzvABytlID9M.5Lf6IQG_xNSYeMLB0VG3fIkw0_r.p1EcYPFBk7M6XBQbx00Wj; HttpOnly; Secure; Path=/; Domain=x.ai; Expires=Fri, 27 Mar 2026 09:28:21 GMT",
+    "strict-transport-security": "max-age=31536000",
+    "vary": "origin, access-control-request-method, access-control-request-headers"
+  }
+}

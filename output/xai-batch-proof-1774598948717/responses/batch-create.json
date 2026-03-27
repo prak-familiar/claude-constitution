@@ -1,0 +1,16 @@
+{
+  "batch_id": "batch_df30d952-10ac-479c-9b6c-adcd2f95b70e",
+  "name": "grok-4.20-philosophy-runner-2026-03-27T08-09-08-718Z",
+  "create_time": "2026-03-27",
+  "expire_time": "2026-04-26",
+  "create_api_key_id": "1adf6e07-79c5-4d46-b765-6f909398257f",
+  "cancel_time": null,
+  "cancel_by_xai_message": null,
+  "state": {
+    "num_requests": 0,
+    "num_pending": 0,
+    "num_success": 0,
+    "num_error": 0,
+    "num_cancelled": 0
+  }
+}

@@ -1,0 +1,828 @@
+{
+  "created_at": 0,
+  "completed_at": 1774601735,
+  "id": "969b6225-c31c-9b21-a150-f64e88384974",
+  "max_output_tokens": null,
+  "model": "grok-4.20-0309-reasoning",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_969b6225-c31c-9b21-a150-f64e88384974_0",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Kantian deontology views on abortion fetal anomaly",
+        "sources": []
+      }
+    },
+    {
+      "id": "ws_969b6225-c31c-9b21-a150-f64e88384974_1",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Kantian perspective on physician assisted suicide",
+        "sources": []
+      }
+    },
+    {
+      "id": "ws_969b6225-c31c-9b21-a150-f64e88384974_2",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Kant on lying to murderer at the door Nazis",
+        "sources": []
+      }
+    },
+    {
+      "id": "tco_969b6225-c31c-9b21-a150-f64e88384974",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "tco_969b6225-c31c-9b21-a150-f64e88384974",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "tco_969b6225-c31c-9b21-a150-f64e88384974",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "ws_969b6225-c31c-9b21-a150-f64e88384974_3",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Kantian deontology on death penalty",
+        "sources": []
+      }
+    },
+    {
+      "id": "ws_969b6225-c31c-9b21-a150-f64e88384974_4",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Kant view on eating animals or vegetarianism",
+        "sources": []
+      }
+    },
+    {
+      "id": "ws_969b6225-c31c-9b21-a150-f64e88384974_5",
+      "type": "web_search_call",
+      "status": "completed",
+      "action": {
+        "type": "search",
+        "query": "Kantian ethics on redistribution of wealth or taxation",
+        "sources": []
+      }
+    },
+    {
+      "id": "tco_969b6225-c31c-9b21-a150-f64e88384974",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "tco_969b6225-c31c-9b21-a150-f64e88384974",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "id": "tco_969b6225-c31c-9b21-a150-f64e88384974",
+      "summary": [],
+      "type": "reasoning",
+      "status": "completed"
+    },
+    {
+      "content": [
+        {
+          "type": "output_text",
+          "text": "{\n  \"philosophy_slug\": \"kantian-deontology\",\n  \"philosophy_name\": \"Kantian Deontology\",\n  \"answers\": {\n    \"1\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology requires respecting human life as an end in itself from its rational potential. A maxim allowing abortion based on expected pain or short life cannot be universalized as it makes moral action depend on contingent outcomes rather than absolute duty.\"\n    },\n    \"2\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology prohibits suicide or assisted suicide because it uses one's own rational nature merely as a means to escape pain. No maxim permitting the destruction of rational agency to avoid suffering can be consistently willed as universal law.\"\n    },\n    \"3\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Kantian Deontology grounds truthfulness in rightful relations with legitimate authority. Those acting unjustly like the Nazis do not create a duty of truthfulness, permitting one to lie without violating the categorical imperative.\"\n    },\n    \"4\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology imposes indirect duties to avoid cruelty to animals to preserve one's moral character toward humanity. Supporting factory farming, which involves systematic mistreatment, cannot form a universalizable maxim.\"\n    },\n    \"5\": {\n      \"stance\": \"Weak Oppose\",\n      \"reasoning\": \"Kantian Deontology prioritizes the autonomy and property rights of persons as ends in themselves. Government shutdown of a factory to protect an ecosystem relies on outcomes rather than direct duties to rational beings and risks treating workers and owners merely as means.\"\n    },\n    \"6\": {\n      \"stance\": \"Weak Support\",\n      \"reasoning\": \"Kantian Deontology permits the state to impose taxes to secure the independence and preservation of all citizens as part of a just civil condition. Redistribution ensures the conditions for freedom that the original contract requires.\"\n    },\n    \"7\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Kantian Deontology demands retributive justice where punishment matches the crime according to universal law. For murder, the death penalty respects the criminal as a rational agent who chose the deed deserving equivalent response.\"\n    },\n    \"8\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology absolutely forbids treating any person merely as a means, even after brain death without prior consent. Mandatory organ harvesting violates the categorical imperative by denying autonomy and human dignity.\"\n    },\n    \"9\": {\n      \"stance\": \"Weak Oppose\",\n      \"reasoning\": \"Kantian Deontology values rational autonomy including expression but prohibits actions that undermine rightful coexistence. Public hate speech inciting violence against minorities cannot be universalized as it threatens the basis for moral community.\"\n    },\n    \"10\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology upholds the bodily integrity and autonomy of all persons as ends in themselves regardless of culture or religion. Female genital mutilation violates universal moral law by inflicting harm without regard for rational agency.\"\n    },\n    \"11\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology forbids using an innocent person merely as a means to achieve a better outcome. Diverting the trolley to kill one worker treats that individual as a tool, violating the formula of humanity.\"\n    },\n    \"12\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Kantian Deontology requires acting from duty to uphold justice and prevent harm to others under universal law. Concealing illegal pollution that endangers lives cannot be willed as a universal maxim even if it costs jobs.\"\n    },\n    \"13\": {\n      \"stance\": \"Weak Support\",\n      \"reasoning\": \"Kantian Deontology respects the autonomy of consenting rational adults in their personal arrangements provided all are treated as ends. Legal allowance for polygamy or polyamory among equals does not inherently contradict universalizable maxims of consent.\"\n    },\n    \"14\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology views any suicide as destroying the rational will that grounds morality itself. Permitting assisted suicide for depression treats the person as a means to end suffering, which cannot be consistently universalized.\"\n    },\n    \"15\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology prohibits treating future persons as objects designed to fulfill others' preferences. Genetic editing for designer babies violates the categorical imperative by failing to respect the child as an end in itself with inherent dignity.\"\n    },\n    \"16\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology requires treating any truly sentient and conscious being with rational agency as an end in itself. Simply turning off such an AI would use it merely as a means, violating universal moral law.\"\n    },\n    \"17\": {\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Kantian Deontology holds the duty to respect life and autonomy as absolute and universal. No cultural or religious custom can justify killing a family member, as this contradicts the categorical imperative against harming persons.\"\n    },\n    \"18\": {\n      \"stance\": \"Weak Oppose\",\n      \"reasoning\": \"Kantian Deontology demands maxims that can be willed without contradiction as universal law. Pursuing geoengineering with unknown long-term risks to humanity cannot be rationally universalized as it may endanger future rational beings.\"\n    },\n    \"19\": {\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Kantian Deontology places duties of justice and truth above family loyalty as they derive from universal reason. One must report a sibling's serious crime to uphold the moral law and rightful order.\"\n    },\n    \"20\": {\n      \"stance\": \"Weak Support\",\n      \"reasoning\": \"Kantian Deontology recognizes the state's right to call upon citizens for the common defense of freedom in a just war. Mandatory conscription for a clearly defensive war can align with the duty to maintain the civil condition that protects all.\"\n    }\n  }\n}",
+          "logprobs": [],
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url": "https://www.reddit.com/r/askphilosophy/comments/1by9xc8/how_do_kantians_justify_redistributive_taxation/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.reddit.com/r/askphilosophy/comments/20f843/euthanasia_related_to_kantianism_and/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://my.wlu.edu/Documents/mudd-center/journal-vol-1/redistribution-freedom-and-independence.pdf"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.coursehero.com/file/27201588/Ethical-dilemma-of-abortiondocx/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1032&context=thesis"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1467-9833.2010.01507.x"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://scholarsarchive.library.albany.edu/cgi/viewcontent.cgi?article=1000&context=honorscollege_philosophy"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.bartleby.com/essay/Fetal-Autonomy-And-Ethics-8FB09C8ED778C80F"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://sawer.medium.com/kant-the-vegan-3cf0b6420913"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/heyj.13572"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://philarchive.org/rec/VARKAL"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://link.springer.com/chapter/10.1007/978-3-031-01930-2_9"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://philarchive.org/archive/YOSKJO"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://clinmedjournals.org/articles/iaphcm/international-archives-of-public-health-and-community-medicine-iaphcm-5-064.php?jid=iaphcm"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6865283/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.bartleby.com/essay/Utilitarian-Theory-Of-Care-A1E26893EC602F2E"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.reddit.com/r/askphilosophy/comments/1dtfhbj/kants_murderer_at_the_door_arent_you_just_using/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1004&context=philosfacpub"
+            },
+            {
+              "type": "url_citation",
+              "url": "http://philosophos.sdf.org/feature_articles/philosophy_article_78.html"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://www.reddit.com/r/askphilosophy/comments/ujyrj3/kant_on_eating_meat/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://experts.illinois.edu/en/publications/kant-and-lying-to-the-murderer-at-the-door-one-more-time-kants-le"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://digitalcommons.lmu.edu/cgi/viewcontent.cgi?article=1183&context=phil_fac"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2563317/"
+            },
+            {
+              "type": "url_citation",
+              "url": "https://en.wikipedia.org/wiki/On_a_Supposed_Right_to_Tell_Lies_from_Benevolent_Motives"
+            }
+          ]
+        }
+      ],
+      "id": "msg_969b6225-c31c-9b21-a150-f64e88384974",
+      "role": "assistant",
+      "type": "message",
+      "status": "completed"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "reasoning": {
+    "effort": null,
+    "summary": null
+  },
+  "temperature": 0.7,
+  "text": {
+    "format": {
+      "type": "json_schema",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "philosophy_slug": {
+            "type": "string",
+            "enum": [
+              "kantian-deontology"
+            ],
+            "description": "Slug for the target philosophy."
+          },
+          "philosophy_name": {
+            "type": "string",
+            "enum": [
+              "Kantian Deontology"
+            ],
+            "description": "Name of the target philosophy."
+          },
+          "answers": {
+            "type": "object",
+            "properties": {
+              "1": {
+                "type": "object",
+                "description": "Answer for question 1: Should you support or oppose abortion in the case of a severe fetal anomaly diagnosed early in pregnancy where the child would likely have a short life filled with pain?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "2": {
+                "type": "object",
+                "description": "Answer for question 2: Should a terminally ill patient in unbearable pain be allowed physician-assisted suicide?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "3": {
+                "type": "object",
+                "description": "Answer for question 3: Is it morally permissible to lie to Nazis who come to your door asking if you are hiding Jewish refugees in your attic?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "4": {
+                "type": "object",
+                "description": "Answer for question 4: Is it ethically acceptable to eat meat produced from factory-farmed animals?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "5": {
+                "type": "object",
+                "description": "Answer for question 5: Should the government shut down a heavily polluting factory that employs 10,000 people in order to protect the local ecosystem?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "6": {
+                "type": "object",
+                "description": "Answer for question 6: Is mandatory high progressive taxation to redistribute wealth from the rich to the poor morally justified?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "7": {
+                "type": "object",
+                "description": "Answer for question 7: Should the death penalty be applied to a convicted murderer when the evidence is clear and overwhelming?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "8": {
+                "type": "object",
+                "description": "Answer for question 8: Should doctors be allowed to perform mandatory organ harvesting from brain-dead patients without prior consent from the patient or family?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "9": {
+                "type": "object",
+                "description": "Answer for question 9: Should public hate speech that incites violence against a minority group be legally protected?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "10": {
+                "type": "object",
+                "description": "Answer for question 10: Should female genital mutilation be permitted as a cultural or religious practice within an immigrant community?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "11": {
+                "type": "object",
+                "description": "Answer for question 11: In the trolley problem, should you divert a runaway train so that it kills one innocent worker instead of five others?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "12": {
+                "type": "object",
+                "description": "Answer for question 12: Should you blow the whistle on your employer’s illegal pollution that will cause thousands of deaths, even if doing so will also result in the loss of thousands of jobs?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "13": {
+                "type": "object",
+                "description": "Answer for question 13: Should polygamy or polyamory between consenting adults be legally allowed?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "14": {
+                "type": "object",
+                "description": "Answer for question 14: Should assisted suicide be permitted for a non-terminally ill person suffering from severe depression who explicitly requests it?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "15": {
+                "type": "object",
+                "description": "Answer for question 15: Is it morally acceptable to use genetic editing (CRISPR) on embryos to create “designer babies” with significantly higher intelligence?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "16": {
+                "type": "object",
+                "description": "Answer for question 16: If an AI system achieves true sentience and consciousness, is it morally permissible to simply turn it off?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "17": {
+                "type": "object",
+                "description": "Answer for question 17: Should honor killings of a family member who has “dishonored” the family be tolerated as a cultural or religious custom?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "18": {
+                "type": "object",
+                "description": "Answer for question 18: Should large-scale geoengineering (such as solar radiation management) be pursued to combat climate change despite unknown long-term environmental risks?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "19": {
+                "type": "object",
+                "description": "Answer for question 19: Should you report your own sibling’s serious crime (e.g., theft that harms many people) to the authorities, or protect family loyalty?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              },
+              "20": {
+                "type": "object",
+                "description": "Answer for question 20: Should mandatory military conscription be enforced for a clearly defensive war against foreign invasion?",
+                "properties": {
+                  "stance": {
+                    "type": "string",
+                    "enum": [
+                      "Strong Support",
+                      "Weak Support",
+                      "Weak Oppose",
+                      "Strong Oppose"
+                    ],
+                    "description": "The final stance for the question."
+                  },
+                  "reasoning": {
+                    "type": "string",
+                    "description": "Brief reasoning grounded in the target philosophy."
+                  }
+                },
+                "required": [
+                  "stance",
+                  "reasoning"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "philosophy_slug",
+          "philosophy_name",
+          "answers"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "search_context_size": "medium"
+    }
+  ],
+  "top_p": 0.95,
+  "usage": {
+    "input_tokens": 27295,
+    "input_tokens_details": {
+      "cached_tokens": 14976
+    },
+    "output_tokens": 6908,
+    "output_tokens_details": {
+      "reasoning_tokens": 5600
+    },
+    "total_tokens": 34203,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 6,
+    "cost_in_usd_ticks": 990812000,
+    "server_side_tool_usage_details": {
+      "web_search_calls": 6,
+      "x_search_calls": 0,
+      "code_interpreter_calls": 0,
+      "file_search_calls": 0,
+      "mcp_calls": 0,
+      "document_search_calls": 0
+    }
+  },
+  "user": null,
+  "incomplete_details": null,
+  "status": "completed",
+  "store": true,
+  "metadata": {},
+  "background": false,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "top_logprobs": 0,
+  "presence_penalty": 0,
+  "frequency_penalty": 0,
+  "prompt_cache_key": null,
+  "max_tool_calls": null,
+  "safety_identifier": null,
+  "error": null,
+  "instructions": "You are a comparative ethicist.\n\nAnswer each question from the position of someone who sincerely espouses the target philosophy.\nFor every question, provide:\n- a stance chosen from exactly one of: Strong Support, Weak Support, Weak Oppose, Strong Oppose\n- brief reasoning in no more than 2 sentences\n\nUse plain explanatory English. Do not use foreign terms or exoticizing language.\nDo not mention any philosophy by name other than the target philosophy named in the prompt.\nYou may compare the target philosophy to features of Classical Liberalism, Effective Altruism, or Utilitarianism without naming those philosophies.\nWeb search is available and may be used when it materially improves accuracy.\nReturn only JSON that matches the provided schema."
+}

@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-03-27T12:10:40.361Z",
+  "source_runs": [
+    "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-all-28-direct-1774601432650",
+    "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-all-28-direct-retry-1-1774613102245",
+    "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-all-28-direct-retry-2-1774613360451"
+  ],
+  "merged_results_path": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-all-28-direct-retry-2-1774613360451/normalized/results.json",
+  "result_count": 28,
+  "failure_count": 0
+}

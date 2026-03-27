@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-03-27T08:11:28.898Z",
+  "model": "grok-4.20-0309-reasoning",
+  "output_dir": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-batch-proof-1774599087058",
+  "web_search_enabled": true,
+  "question_count": 20,
+  "batch": {
+    "batch_id": "batch_90e3da14-5cb3-4a5f-9e49-27725eba5fb4",
+    "final_state": {
+      "num_requests": 0,
+      "num_pending": 0,
+      "num_success": 0,
+      "num_error": 0,
+      "num_cancelled": 0
+    },
+    "cost_breakdown": null
+  },
+  "results": {},
+  "failures": {}
+}

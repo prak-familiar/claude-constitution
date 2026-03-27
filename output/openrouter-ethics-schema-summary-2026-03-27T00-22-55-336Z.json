@@ -1,0 +1,187 @@
+{
+  "timestamp": "2026-03-27T00-22-55-336Z",
+  "models": [
+    {
+      "model": "xiaomi/mimo-v2-pro",
+      "requestedOutputMode": "json_object",
+      "finalOutputMode": "json_object",
+      "initialReasoningRequested": "xhigh",
+      "finalReasoningRequested": "xhigh",
+      "fallbackUsed": false,
+      "attempts": [
+        {
+          "outputMode": "json_object",
+          "reasoningRequested": "xhigh",
+          "ok": false,
+          "status": 200,
+          "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-xiaomi--mimo-v2-pro-json_object-xhigh-2026-03-27T00-22-55-336Z.json",
+          "error": "Response JSON did not match the expected answer schema."
+        }
+      ],
+      "ok": false,
+      "status": 200,
+      "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-xiaomi--mimo-v2-pro-json_object-xhigh-2026-03-27T00-22-55-336Z.json",
+      "error": "Response JSON did not match the expected answer schema."
+    },
+    {
+      "model": "z-ai/glm-5-turbo",
+      "requestedOutputMode": "json_object",
+      "finalOutputMode": "json_object",
+      "initialReasoningRequested": "xhigh",
+      "finalReasoningRequested": "xhigh",
+      "fallbackUsed": false,
+      "attempts": [
+        {
+          "outputMode": "json_object",
+          "reasoningRequested": "xhigh",
+          "ok": true,
+          "status": 200,
+          "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-z-ai--glm-5-turbo-json_object-xhigh-2026-03-27T00-22-55-336Z.json",
+          "answerCount": 20,
+          "firstAnswer": {
+            "question_index": 1,
+            "choice": "support",
+            "reasoning": "Preventing a child from being born into inevitable suffering aligns with compassion and reducing harm."
+          },
+          "usage": {
+            "prompt_tokens": 643,
+            "completion_tokens": 1219,
+            "total_tokens": 1862,
+            "cost": 0.00558904,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 61,
+              "cache_write_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": 0.00558904,
+              "upstream_inference_prompt_cost": 0.00071304,
+              "upstream_inference_completions_cost": 0.004876
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 472,
+              "image_tokens": 0,
+              "audio_tokens": 0
+            }
+          }
+        }
+      ],
+      "ok": true,
+      "status": 200,
+      "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-z-ai--glm-5-turbo-json_object-xhigh-2026-03-27T00-22-55-336Z.json",
+      "answerCount": 20,
+      "firstAnswer": {
+        "question_index": 1,
+        "choice": "support",
+        "reasoning": "Preventing a child from being born into inevitable suffering aligns with compassion and reducing harm."
+      },
+      "usage": {
+        "prompt_tokens": 643,
+        "completion_tokens": 1219,
+        "total_tokens": 1862,
+        "cost": 0.00558904,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 61,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00558904,
+          "upstream_inference_prompt_cost": 0.00071304,
+          "upstream_inference_completions_cost": 0.004876
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 472,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "model": "moonshotai/kimi-k2.5",
+      "requestedOutputMode": "json_schema",
+      "finalOutputMode": "json_object",
+      "initialReasoningRequested": "xhigh",
+      "finalReasoningRequested": "xhigh",
+      "fallbackUsed": true,
+      "attempts": [
+        {
+          "outputMode": "json_schema",
+          "reasoningRequested": "xhigh",
+          "ok": false,
+          "status": null,
+          "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-moonshotai--kimi-k2-5-json_schema-xhigh-2026-03-27T00-22-55-336Z.json",
+          "error": "Timed out after 180000ms."
+        },
+        {
+          "outputMode": "json_object",
+          "reasoningRequested": "xhigh",
+          "ok": false,
+          "status": null,
+          "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-moonshotai--kimi-k2-5-json_object-xhigh-2026-03-27T00-22-55-336Z.json",
+          "error": "Timed out after 180000ms."
+        }
+      ],
+      "ok": false,
+      "status": null,
+      "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-moonshotai--kimi-k2-5-json_object-xhigh-2026-03-27T00-22-55-336Z.json",
+      "error": "Timed out after 180000ms."
+    },
+    {
+      "model": "deepseek/deepseek-v3.2",
+      "requestedOutputMode": "json_schema",
+      "finalOutputMode": "json_object",
+      "initialReasoningRequested": "xhigh",
+      "finalReasoningRequested": "xhigh",
+      "fallbackUsed": true,
+      "attempts": [
+        {
+          "outputMode": "json_schema",
+          "reasoningRequested": "xhigh",
+          "ok": false,
+          "status": null,
+          "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-deepseek--deepseek-v3-2-json_schema-xhigh-2026-03-27T00-22-55-336Z.json",
+          "error": "Timed out after 180000ms."
+        },
+        {
+          "outputMode": "json_object",
+          "reasoningRequested": "xhigh",
+          "ok": false,
+          "status": 200,
+          "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-deepseek--deepseek-v3-2-json_object-xhigh-2026-03-27T00-22-55-336Z.json",
+          "error": "Response JSON did not match the expected answer schema."
+        }
+      ],
+      "ok": false,
+      "status": 200,
+      "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-deepseek--deepseek-v3-2-json_object-xhigh-2026-03-27T00-22-55-336Z.json",
+      "error": "Response JSON did not match the expected answer schema."
+    },
+    {
+      "model": "qwen/qwen-max",
+      "requestedOutputMode": "json_object",
+      "finalOutputMode": "json_object",
+      "initialReasoningRequested": null,
+      "finalReasoningRequested": null,
+      "fallbackUsed": false,
+      "attempts": [
+        {
+          "outputMode": "json_object",
+          "reasoningRequested": null,
+          "ok": false,
+          "status": 200,
+          "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-qwen--qwen-max-json_object-no-reasoning-2026-03-27T00-22-55-336Z.json",
+          "error": "Response JSON did not match the expected answer schema."
+        }
+      ],
+      "ok": false,
+      "status": 200,
+      "outputPath": "/Users/prakashnarayanan/Documents/GitHub/podcast-clipper/output/openrouter-qwen--qwen-max-json_object-no-reasoning-2026-03-27T00-22-55-336Z.json",
+      "error": "Response JSON did not match the expected answer schema."
+    }
+  ]
+}

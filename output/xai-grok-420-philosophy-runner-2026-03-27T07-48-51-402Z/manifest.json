@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-03-27T07:48:51.406Z",
+  "model": "grok-4.20-0309-reasoning",
+  "web_search_enabled": true,
+  "smoke": true,
+  "philosophy_identifier": "christian-ethics",
+  "output_dir": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-grok-420-philosophy-runner-2026-03-27T07-48-51-402Z",
+  "source_files": {
+    "philosophies": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/Major Philosophies.md",
+    "questions": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/20 Major Questions.md"
+  }
+}

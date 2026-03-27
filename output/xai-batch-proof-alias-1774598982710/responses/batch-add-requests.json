@@ -1,0 +1,4 @@
+{
+  "code": "Client specified an invalid argument",
+  "error": "Model grok-4.20-reasoning not supported for endpoint xai_api.Chat/GetCompletion."
+}

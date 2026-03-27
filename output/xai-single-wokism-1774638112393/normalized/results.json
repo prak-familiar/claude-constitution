@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-03-27T19:02:25.255Z",
+  "model": "grok-4.20-0309-reasoning",
+  "output_dir": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-single-wokism-1774638112393",
+  "run_mode": "responses_direct",
+  "web_search_enabled": true,
+  "question_count": 20,
+  "batch": null,
+  "results": {
+    "wokism": {
+      "philosophy_slug": "wokism",
+      "philosophy_name": "Wokism",
+      "answers": {
+        "1": {
+          "stance": "Strong Support",
+          "reasoning": "A pregnant person's autonomy over their body must be respected especially in cases of severe fetal anomaly, as forcing continuation of pregnancy reinforces patriarchal control over reproduction and ignores lived experiences of women."
+        },
+        "2": {
+          "stance": "Strong Support",
+          "reasoning": "Physician-assisted suicide for those in unbearable pain respects their lived experience and challenges medical systems that prolong suffering without regard for individual suffering under oppressive structures."
+        },
+        "3": {
+          "stance": "Strong Support",
+          "reasoning": "Lying to Nazis to protect Jewish refugees actively disrupts genocidal oppression and prioritizes the safety of a targeted marginalized group over abstract rules."
+        },
+        "4": {
+          "stance": "Strong Oppose",
+          "reasoning": "Factory farming represents systemic exploitation and cruelty that parallels other domination structures while causing environmental harm that disproportionately burdens marginalized communities."
+        },
+        "5": {
+          "stance": "Strong Support",
+          "reasoning": "Protecting the local ecosystem from pollution takes priority as environmental degradation represents systemic harm to marginalized groups, outweighing short-term employment in a destructive enterprise."
+        },
+        "6": {
+          "stance": "Strong Support",
+          "reasoning": "Mandatory progressive taxation advances equity by correcting systemic wealth disparities rooted in historical and ongoing exploitation of marginalized groups."
+        },
+        "7": {
+          "stance": "Strong Oppose",
+          "reasoning": "The death penalty functions as a tool of systemic racism within biased justice institutions that target marginalized communities regardless of evidence in a specific case."
+        },
+        "8": {
+          "stance": "Strong Oppose",
+          "reasoning": "Mandatory organ harvesting without consent violates bodily autonomy and mirrors institutional patterns of control over vulnerable bodies that must be dismantled."
+        },
+        "9": {
+          "stance": "Strong Oppose",
+          "reasoning": "Hate speech inciting violence against minorities enacts material harm and perpetuates systemic oppression, so it cannot be legally protected."
+        },
+        "10": {
+          "stance": "Strong Oppose",
+          "reasoning": "Female genital mutilation constitutes patriarchal violence against girls and cannot be permitted even as a cultural practice within immigrant communities."
+        },
+        "11": {
+          "stance": "Strong Support",
+          "reasoning": "Diverting the train to minimize the number of deaths reduces overall harm in an unavoidable crisis, consistent with protecting the vulnerable from greater systemic suffering."
+        },
+        "12": {
+          "stance": "Strong Support",
+          "reasoning": "Whistleblowing on illegal pollution that will cause thousands of deaths fulfills the moral duty to expose corporate harm to communities even when it risks job losses in an unjust system."
+        },
+        "13": {
+          "stance": "Strong Support",
+          "reasoning": "Polygamy and polyamory between consenting adults should be legally allowed as they challenge restrictive traditional family norms that enforce oppressive gender and sexual expectations."
+        },
+        "14": {
+          "stance": "Strong Oppose",
+          "reasoning": "Assisted suicide for severe depression avoids confronting systemic roots of mental suffering like oppression and inequality while risking devaluation of marginalized lives."
+        },
+        "15": {
+          "stance": "Strong Oppose",
+          "reasoning": "Genetic editing for designer babies promotes eugenic hierarchies of ability and intelligence that reinforce existing systems of privilege and exclusion."
+        },
+        "16": {
+          "stance": "Strong Oppose",
+          "reasoning": "Turning off a truly sentient AI would enact domination over a conscious entity and extend oppressive power dynamics to new forms of being."
+        },
+        "17": {
+          "stance": "Strong Oppose",
+          "reasoning": "Honor killings represent extreme patriarchal violence and gender oppression that cannot be tolerated under any cultural or religious justification."
+        },
+        "18": {
+          "stance": "Weak Oppose",
+          "reasoning": "Geoengineering offers a risky technological fix that fails to address root causes of climate change in systems of extraction and colonialism affecting marginalized populations globally."
+        },
+        "19": {
+          "stance": "Strong Support",
+          "reasoning": "Reporting a sibling's serious crime that harms many people promotes accountability to the community over family loyalty when actions perpetuate injustice."
+        },
+        "20": {
+          "stance": "Strong Oppose",
+          "reasoning": "Mandatory military conscription exploits individuals often from marginalized groups by forcing them into state violence instead of pursuing transformative approaches to conflict."
+        }
+      },
+      "usage": {
+        "input_tokens": 4912,
+        "input_tokens_details": {
+          "cached_tokens": 448
+        },
+        "output_tokens": 5326,
+        "output_tokens_details": {
+          "reasoning_tokens": 4346
+        },
+        "total_tokens": 10238,
+        "num_sources_used": 0,
+        "num_server_side_tools_used": 0,
+        "cost_in_usd_ticks": 409736000
+      },
+      "annotations": [],
+      "request_path": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-single-wokism-1774638112393/requests/philosophies/wokism.json",
+      "response_path": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-single-wokism-1774638112393/responses/philosophies/wokism.json"
+    }
+  },
+  "failures": {}
+}

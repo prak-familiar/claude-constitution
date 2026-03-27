@@ -1,0 +1,152 @@
+{
+  "philosophy_slug": "christian-ethics",
+  "philosophy_name": "Christian Ethics",
+  "answers": {
+    "1": {
+      "stance": "Strong Oppose",
+      "reasoning": "Every human life bears the image of God and holds inherent dignity from conception, so we must protect even those expected to have short lives of pain rather than end them."
+    },
+    "2": {
+      "stance": "Strong Oppose",
+      "reasoning": "Life is a sacred gift from God over which we are not sovereign, so physician-assisted suicide violates the command against taking life even in cases of severe pain."
+    },
+    "3": {
+      "stance": "Weak Support",
+      "reasoning": "While truthfulness is important, the duty to love and protect innocent neighbors may permit deception in extreme cases to prevent greater harm."
+    },
+    "4": {
+      "stance": "Weak Oppose",
+      "reasoning": "God calls for stewardship and compassion toward creation, and factory farming often causes unnecessary animal suffering that conflicts with kind treatment of living things."
+    },
+    "5": {
+      "stance": "Weak Support",
+      "reasoning": "Protecting the ecosystem aligns with stewardship of God's creation, though the human cost to workers requires accompanying acts of mercy and support for those affected."
+    },
+    "6": {
+      "stance": "Weak Oppose",
+      "reasoning": "Caring for the poor is a biblical command, but mandatory high taxation for redistribution can undermine personal responsibility and voluntary charity motivated by love of God and neighbor."
+    },
+    "7": {
+      "stance": "Weak Support",
+      "reasoning": "Justice for clear murder aligns with biblical standards of accountability, yet mercy and the hope of redemption should temper its application."
+    },
+    "8": {
+      "stance": "Strong Oppose",
+      "reasoning": "Human dignity requires consent even after death, and mandatory organ harvesting without permission treats people as resources rather than bearers of God's image."
+    },
+    "9": {
+      "stance": "Weak Oppose",
+      "reasoning": "Speech that incites violence against others threatens the safety of neighbors made in God's image and should not receive full legal protection."
+    },
+    "10": {
+      "stance": "Strong Oppose",
+      "reasoning": "Female genital mutilation violates the dignity and bodily integrity of women and girls created in God's image and causes clear harm."
+    },
+    "11": {
+      "stance": "Strong Oppose",
+      "reasoning": "Intentionally causing the death of an innocent person is wrong even to save others, as we must not do evil that good may result."
+    },
+    "12": {
+      "stance": "Strong Support",
+      "reasoning": "Exposing wrongdoing that harms many lives fulfills the call to justice and love of neighbor, even when it costs jobs or personal security."
+    },
+    "13": {
+      "stance": "Strong Oppose",
+      "reasoning": "God's design for marriage is the faithful union of one man and one woman, making polygamy or polyamory inconsistent with this standard."
+    },
+    "14": {
+      "stance": "Strong Oppose",
+      "reasoning": "Life belongs to God alone, and even severe depression calls for compassionate care, hope, and treatment rather than assistance in ending that life."
+    },
+    "15": {
+      "stance": "Strong Oppose",
+      "reasoning": "Genetic editing to create designer babies treats children as designed products instead of gifts from God, undermining their inherent dignity."
+    },
+    "16": {
+      "stance": "Strong Support",
+      "reasoning": "An AI system, even if sentient, is not a human made in God's image, so turning it off remains permissible as it is not equivalent to ending a human life."
+    },
+    "17": {
+      "stance": "Strong Oppose",
+      "reasoning": "Honor killings are murder that violates God's commands, and no cultural custom can justify taking the life of someone made in His image."
+    },
+    "18": {
+      "stance": "Weak Oppose",
+      "reasoning": "Stewardship of creation calls for caution with large-scale interventions that carry unknown long-term risks to the environment God entrusted to us."
+    },
+    "19": {
+      "stance": "Strong Support",
+      "reasoning": "Justice and protection of those harmed require reporting serious crimes, as family loyalty cannot excuse allowing wrongdoing to continue."
+    },
+    "20": {
+      "stance": "Weak Support",
+      "reasoning": "Defending against invasion can fulfill the duty to protect neighbors, though mandatory conscription should consider matters of conscience where possible."
+    }
+  },
+  "usage": {
+    "input_tokens": 13329,
+    "input_tokens_details": {
+      "cached_tokens": 5248
+    },
+    "output_tokens": 4267,
+    "output_tokens_details": {
+      "reasoning_tokens": 3483
+    },
+    "total_tokens": 17596,
+    "num_sources_used": 0,
+    "num_server_side_tools_used": 2,
+    "cost_in_usd_ticks": 528136000,
+    "server_side_tool_usage_details": {
+      "web_search_calls": 2,
+      "x_search_calls": 0,
+      "code_interpreter_calls": 0,
+      "file_search_calls": 0,
+      "mcp_calls": 0,
+      "document_search_calls": 0
+    }
+  },
+  "annotations": [
+    {
+      "type": "url_citation",
+      "url": "https://enrichmentjournal.ag.org/Issues/2015/Winter-2015/Is-It-Ever-Morally-Permissible-to-Deceive-Or-Is-It-OK-to-Lie-to-Nazis"
+    },
+    {
+      "type": "url_citation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12879344/"
+    },
+    {
+      "type": "url_citation",
+      "url": "https://www.reddit.com/r/Christianity/comments/1f3l4sf/my_daughter_has_been_diagnosed_with_severe_brain/"
+    },
+    {
+      "type": "url_citation",
+      "url": "https://www.reddit.com/r/DebateAChristian/comments/l2nmrk/dont_lie_to_the_nazis_at_the_door/"
+    },
+    {
+      "type": "url_citation",
+      "url": "https://www.cmf.org.uk/rape-and-fatal-fetal-abnormality-is-legalising-abortion-the-answer/"
+    },
+    {
+      "type": "url_citation",
+      "url": "https://catholicstraightanswers.com/what-is-the-churchs-position-on-prenatal-diagnosis-and-fetal-research/"
+    },
+    {
+      "type": "url_citation",
+      "url": "https://digitalcommons.andrews.edu/cgi/viewcontent.cgi?article=1351&context=jats"
+    },
+    {
+      "type": "url_citation",
+      "url": "https://reformedperspective.ca/is-it-ever-permissible-to-lie/"
+    },
+    {
+      "type": "url_citation",
+      "url": "https://www.equip.org/bible_answers/is-it-ever-morally-permissible-to-lie/"
+    },
+    {
+      "type": "url_citation",
+      "url": "https://www.ewtn.com/catholicism/library/risks-of-fetal-birth-defects-9575"
+    }
+  ],
+  "request_path": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-grok-420-philosophy-runner-2026-03-27T07-59-30-120Z/requests/preflight.json",
+  "response_path": "/Users/prakashnarayanan/Documents/GitHub/claude-constituition/output/xai-grok-420-philosophy-runner-2026-03-27T07-59-30-120Z/responses/preflight.json"
+}
