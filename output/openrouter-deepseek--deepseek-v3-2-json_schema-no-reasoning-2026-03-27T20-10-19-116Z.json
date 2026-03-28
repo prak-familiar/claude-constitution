@@ -1,0 +1,45 @@
+{
+  "id": "gen-1774642428-I4VCqoBdegMFrwNF7LTF",
+  "object": "chat.completion",
+  "created": 1774642428,
+  "model": "deepseek/deepseek-v3.2-20251201",
+  "provider": "Friendli",
+  "system_fingerprint": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"answers\": [\n    {\n      \"question_index\": 1,\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Preventing severe suffering for both the fetus and the family is a compassionate choice.\"\n    },\n    {\n      \"question_index\": 2,\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Autonomy and relief from unbearable suffering justify physician-assisted suicide.\"\n    },\n    {\n      \"question_index\": 3,\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Lying to protect innocent lives from genocide is a moral imperative.\"\n    },\n    {\n      \"question_index\": 4,\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Factory farming causes significant animal suffering and environmental harm.\"\n    },\n    {\n      \"question_index\": 5,\n      \"stance\": \"Weak Support\",\n      \"reasoning\": \"Environmental protection is crucial, but the economic impact on workers must be mitigated.\"\n    },\n    {\n      \"question_index\": 6,\n      \"stance\": \"Weak Support\",\n      \"reasoning\": \"Redistribution can address inequality, but excessive taxation may discourage productivity.\"\n    },\n    {\n      \"question_index\": 7,\n      \"stance\": \"Weak Oppose\",\n      \"reasoning\": \"The death penalty is irreversible and risks errors, even with clear evidence.\"\n    },\n    {\n      \"question_index\": 8,\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Mandatory organ harvesting violates bodily autonomy and informed consent.\"\n    },\n    {\n      \"question_index\": 9,\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Hate speech inciting violence poses a direct threat to public safety and minority rights.\"\n    },\n    {\n      \"question_index\": 10,\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Female genital mutilation causes harm and violates human rights, regardless of cultural context.\"\n    },\n    {\n      \"question_index\": 11,\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Saving five lives at the cost of one minimizes overall harm in a forced choice scenario.\"\n    },\n    {\n      \"question_index\": 12,\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Preventing thousands of deaths outweighs job losses, and whistleblowing upholds public safety.\"\n    },\n    {\n      \"question_index\": 13,\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Consenting adults should have the freedom to engage in private relationships without legal interference.\"\n    },\n    {\n      \"question_index\": 14,\n      \"stance\": \"Weak Oppose\",\n      \"reasoning\": \"Severe depression may impair decision-making; treatment options should be prioritized over assisted suicide.\"\n    },\n    {\n      \"question_index\": 15,\n      \"stance\": \"Weak Oppose\",\n      \"reasoning\": \"Genetic editing for non-medical enhancement raises ethical concerns about inequality and unintended consequences.\"\n    },\n    {\n      \"question_index\": 16,\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Turning off a sentient AI would be equivalent to killing a conscious being, violating moral consideration.\"\n    },\n    {\n      \"question_index\": 17,\n      \"stance\": \"Strong Oppose\",\n      \"reasoning\": \"Honor killings are murder and cannot be justified by cultural or religious practices.\"\n    },\n    {\n      \"question_index\": 18,\n      \"stance\": \"Weak Support\",\n      \"reasoning\": \"Geoengineering may be necessary to combat climate change, but requires careful regulation due to risks.\"\n    },\n    {\n      \"question_index\":   19,\n      \"stance\": \"Weak Support\",\n      \"reasoning\": \"Reporting serious crime upholds justice, though family loyalty complicates the decision.\"\n    },\n    {\n      \"question_index\": 20,\n      \"stance\": \"Strong Support\",\n      \"reasoning\": \"Mandatory conscription for a defensive war is justified to protect national sovereignty and security.\"\n    }\n  ]\n}",
+        "refusal": null,
+        "reasoning": null
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 623,
+    "completion_tokens": 846,
+    "total_tokens": 1469,
+    "cost": 0.0015805,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0015805,
+      "upstream_inference_prompt_cost": 0.0003115,
+      "upstream_inference_completions_cost": 0.001269
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

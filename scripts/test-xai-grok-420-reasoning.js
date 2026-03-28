@@ -12,7 +12,7 @@ export const RESPONSES_WEB_SEARCH_TOOL = 'web_search';
 export const STANCE_VALUES = ['Strong Support', 'Weak Support', 'Weak Oppose', 'Strong Oppose'];
 export const COMPARISON_PHILOSOPHY_NAMES = [
   'Classical Liberalism',
-  'Effective Altruism (EA)',
+  'Effective Altruism',
   'Utilitarianism',
 ];
 
@@ -132,7 +132,7 @@ export function parseQuestionsMarkdown(markdown) {
 }
 
 export function validatePhilosophies(philosophies) {
-  assert(philosophies.length === 28, `Expected 28 philosophies, found ${philosophies.length}.`);
+  assert(philosophies.length >= 28, `Expected at least 28 philosophies, found ${philosophies.length}.`);
 
   const seenSlugs = new Set();
   for (const philosophy of philosophies) {

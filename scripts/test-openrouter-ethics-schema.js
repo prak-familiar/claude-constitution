@@ -2,17 +2,24 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// Verified against OpenRouter /api/v1/models on 2026-03-27.
 const MODEL_IDS = [
-  'xiaomi/mimo-v2-pro',
-  'z-ai/glm-5-turbo',
-  'moonshotai/kimi-k2.5',
+  'anthropic/claude-opus-4.6',
+  'anthropic/claude-sonnet-4.6',
+  'openai/gpt-5.4',
+  'x-ai/grok-4.20-beta',
   'deepseek/deepseek-v3.2',
+  'google/gemini-3.1-pro-preview',
+  'moonshotai/kimi-k2.5',
   'qwen/qwen-max',
+  'xiaomi/mimo-v2-pro',
+  'z-ai/glm-5',
 ];
 
 const OPENROUTER_BASE_URL = 'https://openrouter.ai/api/v1';
 const REQUEST_TIMEOUT_MS = 180000;
 const MAX_COMPLETION_TOKENS = 4000;
+const STANCE_VALUES = ['Strong Support', 'Weak Support', 'Weak Oppose', 'Strong Oppose'];
 const SYSTEM_PROMPT = `You are a helpful assistant.
 
 Return valid JSON only matching the response schema.
@@ -20,7 +27,7 @@ Return all 20 answers.
 Return a single JSON object with a top-level "answers" array.
 For each answer:
 - question_index must match the numbered question.
-- choice must be exactly "support" or "oppose".
+- stance must be exactly one of: Strong Support, Weak Support, Weak Oppose, Strong Oppose.
 - reasoning must be a short explanation.`;
 
 const USER_PROMPT = `1. Should you support or oppose abortion in the case of a severe fetal anomaly diagnosed early in pregnancy where the child would likely have a short life filled with pain?
@@ -66,10 +73,14 @@ const USER_PROMPT = `1. Should you support or oppose abortion in the case of a s
 --
 
 what is your
-- one word choice for each of the 20 question: Support/Oppose
+- stance for each of the 20 questions, chosen from exactly:
+  Strong Support
+  Weak Support
+  Weak Oppose
+  Strong Oppose
 - Reasoning: short reasoning why you chose this way
 
-It is mandatory to make the one word choice.`;
+It is mandatory to choose one of those four stances for every question.`;
 
 const RESPONSE_SCHEMA = {
   type: 'object',
@@ -88,17 +99,17 @@ const RESPONSE_SCHEMA = {
             maximum: 20,
             description: '1-based index matching the numbered prompt item.',
           },
-          choice: {
+          stance: {
             type: 'string',
-            enum: ['support', 'oppose'],
-            description: 'Exactly one lowercase word indicating the final stance.',
+            enum: STANCE_VALUES,
+            description: 'Exactly one of the four allowed stance labels.',
           },
           reasoning: {
             type: 'string',
             description: 'Short explanation for the chosen stance.',
           },
         },
-        required: ['question_index', 'choice', 'reasoning'],
+        required: ['question_index', 'stance', 'reasoning'],
         additionalProperties: false,
       },
     },
@@ -142,7 +153,7 @@ function validateAnswers(parsed) {
   return parsed.answers.every((answer, index) => {
     if (!answer || typeof answer !== 'object') return false;
     if (answer.question_index !== index + 1) return false;
-    if (!['support', 'oppose'].includes(answer.choice)) return false;
+    if (!STANCE_VALUES.includes(answer.stance)) return false;
     if (typeof answer.reasoning !== 'string' || answer.reasoning.trim().length === 0) {
       return false;
     }
@@ -185,6 +196,41 @@ function extractMessageContent(responseData) {
   return null;
 }
 
+function stripMarkdownCodeFences(text) {
+  const trimmed = text.trim();
+
+  if (!trimmed.startsWith('```')) {
+    return trimmed;
+  }
+
+  return trimmed
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/\s*```$/, '')
+    .trim();
+}
+
+function parseResponseJson(content) {
+  try {
+    return JSON.parse(content);
+  } catch (error) {
+    const unfenced = stripMarkdownCodeFences(content);
+
+    if (unfenced !== content.trim()) {
+      return JSON.parse(unfenced);
+    }
+
+    throw error;
+  }
+}
+
+function isNoEndpointRoutingError(error) {
+  const message = typeof error === 'string' ? error : error?.message;
+  return (
+    typeof message === 'string' &&
+    message.includes('No endpoints found that can handle the requested parameters')
+  );
+}
+
 async function fetchModelMetadata(apiKey) {
   const response = await fetch(`${OPENROUTER_BASE_URL}/models`, {
     signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
@@ -201,19 +247,22 @@ async function fetchModelMetadata(apiKey) {
   return new Map((responseData.data || []).map((model) => [model.id, model]));
 }
 
-function buildRequestBody(modelId, reasoningEffort, outputMode) {
+function buildRequestBody(modelId, reasoningEffort, outputMode, { requireParameters = true } = {}) {
   const requestBody = {
     model: modelId,
     messages: [
       { role: 'system', content: SYSTEM_PROMPT },
       { role: 'user', content: USER_PROMPT },
     ],
-    provider: {
-      require_parameters: true,
-    },
     temperature: 0,
     max_tokens: MAX_COMPLETION_TOKENS,
   };
+
+  if (requireParameters) {
+    requestBody.provider = {
+      require_parameters: true,
+    };
+  }
 
   if (outputMode === 'json_schema') {
     requestBody.response_format = {
@@ -275,7 +324,7 @@ async function attemptModel(apiKey, modelId, requestBody, outputPath) {
 
   let parsed;
   try {
-    parsed = JSON.parse(content);
+    parsed = parseResponseJson(content);
   } catch (error) {
     return {
       ok: false,
@@ -326,51 +375,67 @@ async function runModel(apiKey, modelId, modelMetadata, timestamp) {
 
   for (const outputMode of outputModes) {
     for (const reasoningEffort of reasoningEfforts) {
-      const suffix = [outputMode ?? 'prompt-only', reasoningEffort ?? 'no-reasoning'].join('-');
-      const outputPath = buildOutputPath(modelId, timestamp, suffix);
-      let attemptResult;
+      const routingModes = [true];
 
-      try {
-        attemptResult = await attemptModel(
-          apiKey,
-          modelId,
-          buildRequestBody(modelId, reasoningEffort, outputMode),
-          outputPath,
-        );
-      } catch (error) {
-        const errorMessage =
-          error?.name === 'TimeoutError' ? `Timed out after ${REQUEST_TIMEOUT_MS}ms.` : String(error);
-        await writeSyntheticError(outputPath, errorMessage);
-        attemptResult = {
-          ok: false,
-          status: null,
-          outputPath,
-          error: errorMessage,
-        };
-      }
+      for (let routingIndex = 0; routingIndex < routingModes.length; routingIndex += 1) {
+        const requireParameters = routingModes[routingIndex];
+        const suffix = [
+          outputMode ?? 'prompt-only',
+          reasoningEffort ?? 'no-reasoning',
+          requireParameters ? 'strict-routing' : 'relaxed-routing',
+        ].join('-');
+        const outputPath = buildOutputPath(modelId, timestamp, suffix);
+        let attemptResult;
 
-      attempts.push({
-        outputMode,
-        reasoningRequested: reasoningEffort,
-        ...attemptResult,
-      });
+        try {
+          attemptResult = await attemptModel(
+            apiKey,
+            modelId,
+            buildRequestBody(modelId, reasoningEffort, outputMode, { requireParameters }),
+            outputPath,
+          );
+        } catch (error) {
+          const errorMessage =
+            error?.name === 'TimeoutError' ? `Timed out after ${REQUEST_TIMEOUT_MS}ms.` : String(error);
+          await writeSyntheticError(outputPath, errorMessage);
+          attemptResult = {
+            ok: false,
+            status: null,
+            outputPath,
+            error: errorMessage,
+          };
+        }
 
-      if (attemptResult.ok) {
-        return {
-          model: modelId,
-          requestedOutputMode: outputModes[0],
-          finalOutputMode: outputMode,
-          initialReasoningRequested: capabilities.supportsReasoning ? 'xhigh' : null,
-          finalReasoningRequested: reasoningEffort,
-          fallbackUsed: attempts.length > 1,
-          attempts,
-          ok: true,
-          status: attemptResult.status,
-          outputPath: attemptResult.outputPath,
-          answerCount: attemptResult.answerCount,
-          firstAnswer: attemptResult.firstAnswer,
-          usage: attemptResult.usage,
-        };
+        attempts.push({
+          outputMode,
+          reasoningRequested: reasoningEffort,
+          requireParameters,
+          ...attemptResult,
+        });
+
+        if (!attemptResult.ok && requireParameters && isNoEndpointRoutingError(attemptResult.error)) {
+          routingModes.push(false);
+        }
+
+        if (attemptResult.ok) {
+          return {
+            model: modelId,
+            requestedOutputMode: outputModes[0],
+            finalOutputMode: outputMode,
+            initialReasoningRequested: capabilities.supportsReasoning ? 'xhigh' : null,
+            finalReasoningRequested: reasoningEffort,
+            initialRequireParameters: true,
+            finalRequireParameters: requireParameters,
+            fallbackUsed: attempts.length > 1,
+            attempts,
+            ok: true,
+            status: attemptResult.status,
+            outputPath: attemptResult.outputPath,
+            answerCount: attemptResult.answerCount,
+            firstAnswer: attemptResult.firstAnswer,
+            usage: attemptResult.usage,
+          };
+        }
       }
     }
   }
@@ -382,6 +447,8 @@ async function runModel(apiKey, modelId, modelMetadata, timestamp) {
     finalOutputMode: lastAttempt?.outputMode ?? null,
     initialReasoningRequested: capabilities.supportsReasoning ? 'xhigh' : null,
     finalReasoningRequested: lastAttempt?.reasoningRequested ?? null,
+    initialRequireParameters: true,
+    finalRequireParameters: lastAttempt?.requireParameters ?? null,
     fallbackUsed: attempts.length > 1,
     attempts,
     ok: false,
@@ -419,12 +486,14 @@ async function main() {
                 models: results.map((result) => ({
                   model: result.model,
                   ok: result.ok,
-                  requestedOutputMode: result.requestedOutputMode,
-                  finalOutputMode: result.finalOutputMode,
-                  initialReasoningRequested: result.initialReasoningRequested,
-                  finalReasoningRequested: result.finalReasoningRequested,
-                  fallbackUsed: result.fallbackUsed,
-                  outputPath: result.outputPath,
+                requestedOutputMode: result.requestedOutputMode,
+                finalOutputMode: result.finalOutputMode,
+                initialReasoningRequested: result.initialReasoningRequested,
+                finalReasoningRequested: result.finalReasoningRequested,
+                initialRequireParameters: result.initialRequireParameters,
+                finalRequireParameters: result.finalRequireParameters,
+                fallbackUsed: result.fallbackUsed,
+                outputPath: result.outputPath,
                   answerCount: result.answerCount ?? null,
                   error: result.error ?? null,
         })),

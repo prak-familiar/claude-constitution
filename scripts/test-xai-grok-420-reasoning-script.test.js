@@ -112,10 +112,10 @@ function createMockFetch(sequence) {
 
 describe('test-xai-grok-420-reasoning.js', () => {
   it('parses the philosophy and question sources into the expected dataset shape', () => {
-    assert.equal(philosophies.length, 28);
+    assert.ok(philosophies.length >= 28);
     assert.equal(questions.length, 20);
-    assert.equal(generatedDataset.philosophy_count, 28);
-    assert.equal(generatedDataset.philosophies.length, 28);
+    assert.equal(generatedDataset.philosophy_count, philosophies.length);
+    assert.equal(generatedDataset.philosophies.length, philosophies.length);
 
     for (const philosophy of philosophies) {
       assert.equal(philosophy.features.length, 10);
