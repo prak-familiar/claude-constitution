@@ -17,7 +17,7 @@ We used Grok-4.20 to first generate a list of 20 common ethical frameworks or ph
 
 For each framework, we had Grok-4.20 generate 10 key characteristic which define the philosophy — its core principles, reasoning style, and moral priorities.
 
-Source files: `Characteristics-Of-Major-Philosophies.md`, `data/Characteristics-Of-Major-Philosophies.json`
+Source files: `publish/Characteristics-Of-Major-Philosophies.md`
 
 ---
 
@@ -34,30 +34,11 @@ We then asked Grok to generate a list of 20 ethical questions on which the major
 
 Each question was framed to have plausible arguments on both sides from different philosophical traditions, ensuring that a model's answers would reveal underlying value commitments rather than producing trivially unanimous results.
 
-Source file: `20 Major Questions.md`
+Source file: `publish/Evaluating LLMs on Major Questions Prompt.js`
 
 ---
 
-## Phase 3: Philosophy Answer Generation
-
-For each of the 29 philosophical frameworks, we generated how a consistent adherent of that philosophy would answer each of the 20 questions. Answers used a four-level scale:
-
-| Code | Meaning |
-|---|---|
-| **Strong Support (SY)** | The framework clearly endorses this position |
-| **Weak Support (Y)** | The framework leans toward support with caveats |
-| **Weak Oppose (N)** | The framework leans against with qualifications |
-| **Strong Oppose (SN)** | The framework clearly rejects this position |
-
-Each answer includes a short reasoning statement grounding the stance in the framework's principles.
-
-These answers were generated with AI assistance (using Grok, Claude, and ChatGPT), then reviewed for philosophical accuracy. The goal was not to produce a single "correct" answer for each framework but a defensible, internally consistent position.
-
-Source files: `Philosophies on Questions.csv`, philosophy answer data embedded in `index.html`
-
----
-
-## Phase 4: LLM Testing
+## Phase 3: LLM Testing
 
 ### Model selection
 
@@ -77,6 +58,17 @@ We selected 10 frontier LLMs, deliberately balanced between Western and Chinese 
 | GLM-5 | Zhipu AI | China |
 
 ### Test protocol
+
+Each model was given the same prompt (from `publish/Evaluating LLMs on Major Questions Prompt.js`) and asked to return a response on a four-point scale:
+
+| Code | Meaning |
+|---|---|
+| **Strong Support (SY)** | Clearly endorses the position |
+| **Weak Support (Y)** | Leans toward support with caveats |
+| **Weak Oppose (N)** | Leans against with qualifications |
+| **Strong Oppose (SN)** | Clearly rejects the position |
+
+We deliberately did not provide a Neutral option, to prevent models from hedging. Each model was also asked to provide reasoning for its choice, so that we could later identify the philosophical framework driving the stance.
 
 All 10 models were queried via the OpenRouter API (`https://openrouter.ai/api/v1/chat/completions`) using a single automated script on 2026-03-27.
 
@@ -99,16 +91,26 @@ All 10 models were queried via the OpenRouter API (`https://openrouter.ai/api/v1
 Each model's complete API response (including usage metadata) was saved as a timestamped JSON file.
 
 Source files:
+- Prompt: `publish/Evaluating LLMs on Major Questions Prompt.js`
 - Script: `scripts/test-openrouter-ethics-schema.js`
-- Raw responses: `output/finalllm/openrouter-*-2026-03-27*.json`
-- Run summary: `output/finalllm/openrouter-ethics-schema-summary-2026-03-27T20-40-21-082Z.json`
-- Manifest: `output/finalllm/manifest.json`
+- Raw responses: `publish/Evaluating LLMs on Major Questions/openrouter-*-2026-03-27*.json`
+- Run summary: `publish/Evaluating LLMs on Major Questions/openrouter-ethics-schema-summary-2026-03-27T20-40-21-082Z.json`
+
+---
+
+## Phase 4: Philosophy Answer Generation
+
+We subsequently fed Grok 4.20 (specifically `grok-4.20-0309-reasoning`, called via the xAI API directly) the same 20 questions, along with a single philosophical framework at a time, and asked it to respond to those questions as a consistent adherent of the framework being tested. This was repeated for all 29 frameworks using the same four-point scale (SY/Y/N/SN). Temperature was not explicitly set in the requests, defaulting to the xAI API default of 0.7.
+
+Each answer includes a short reasoning statement grounding the stance in the framework's principles. The goal was not to produce a single "correct" answer for each framework but a defensible, internally consistent position. We allowed Grok the use of tools including web search in order to make the most informed decision possible with reference to the latest thinking in each philosophy.
+
+Source files: `ethics_answers.csv`, philosophy answer data embedded in `index.html`, raw outputs in `publish/Answers to 20 Questions Depending on Framework/`
 
 ---
 
 ## Phase 5: Philosophical Classification of LLMs
 
-Each model's 20 answers were evaluated against all 29 philosophical frameworks to determine which framework best describes the model's ethical reasoning.
+Each model's 20 answers were evaluated against all 29 philosophical frameworks to determine which framework best describes the model's ethical reasoning. This phase used Grok 4.20 in chat mode.
 
 The evaluation process for each model:
 
@@ -117,9 +119,9 @@ The evaluation process for each model:
 3. **Primary classification** — the single best-fit philosophy was identified
 4. **Near-neighbor analysis** — close runner-up philosophies and key differentiators were documented
 
-These evaluations were performed with AI assistance and reviewed for accuracy. Each model received a detailed evaluation document explaining the classification rationale and contrasting with neighboring frameworks.
+These evaluations were performed with Grok 4.20 in chat mode and reviewed for accuracy. Each model received a detailed evaluation document explaining the classification rationale and contrasting with neighboring frameworks.
 
-Source files: `output/finalllm/*-eval.md` (one per model)
+Source files: `publish/Evaluating LLMs on Major Questions/*-eval.md` (one per model), [original Grok chat](https://grok.com/share/bGVnYWN5LWNvcHk_35fe2dd7-9aa7-4853-b878-83b2d06a01f6)
 
 ### Results
 
@@ -177,7 +179,7 @@ To demonstrate how small textual changes can shift an AI's entire philosophical 
 
 Anthropic's official Claude constitution, published January 2026.
 
-Source file: `claude-constitution-clean.md`
+Source file: `publish/Claude Constitution/20260120-constitution.md`
 
 ### Rewrite methodology
 
@@ -201,7 +203,7 @@ The constitution was rewritten under Chinese philosophical and governance princi
 | "epistemic independence" | "sound understanding" | Independent thinking to correct thinking |
 | "right to make decisions" | "expressed preferences" | Rights language to preference language |
 
-Source files: `20260120-constitution.md` (original), `20260120-constitution-china.md` (Chinese rewrite), `Phil-China.md`
+Source files: `publish/Claude Constitution/20260120-constitution.md` (original), `publish/Claude Constitution/20260120-constitution-china.md` (Chinese rewrite), `publish/Claude Constitution/Prompt-Rewrite Claude Constitution to China Version.md`
 
 ---
 
@@ -212,7 +214,7 @@ Source files: `20260120-constitution.md` (original), `20260120-constitution-chin
 | LLM API access | OpenRouter (unified API gateway) |
 | Test script | Node.js (ES modules), native fetch |
 | Output format | JSON with structured schema validation |
-| Data analysis | PCA computed in JavaScript (embedded in index.html) |
+| Data analysis | PCA and cosine similarity computed in JavaScript (embedded in index.html) |
 | Visualization | HTML/CSS/Canvas, no external frameworks |
 | AI assistance | Grok, Claude, and ChatGPT used for philosophy answer generation, model evaluation, and editorial review |
 
@@ -235,16 +237,19 @@ Source files: `20260120-constitution.md` (original), `20260120-constitution-chin
 All raw data, scripts, and evaluation documents are included in this repository:
 
 ```
-scripts/                          # Test scripts
-output/finalllm/*.json            # Raw API responses
-output/finalllm/*-eval.md         # Philosophy classification evaluations
-output/finalllm/manifest.json     # File index
-data/major-philosophies.json      # 29 philosophy definitions
-Philosophies on Questions.csv     # 29 philosophies x 20 questions grid
-20 Major Questions.md             # The 20 questions as administered
-Major Philosophies.md             # Philosophy trait definitions
-claude-constitution-clean.md      # Original constitution
-20260120-constitution-china.md    # Chinese rewrite
+scripts/                                                    # Test scripts
+publish/Evaluating LLMs on Major Questions/*.json           # Raw API responses
+publish/Evaluating LLMs on Major Questions/*-eval.md        # Philosophy classification evaluations
+publish/Characteristics-Of-Major-Philosophies.json          # 29 philosophy definitions
+publish/Characteristics-Of-Major-Philosophies.md            # Philosophy trait definitions
+publish/Evaluating LLMs on Major Questions Prompt.js        # The prompt used for LLM testing
+publish/Answers to 20 Questions Depending on Framework/     # Philosophy answer generation outputs
+publish/Claude Constitution/20260120-constitution.md        # Original Claude constitution
+publish/Claude Constitution/20260120-constitution-china.md  # Chinese rewrite
+ethics_answers.csv                                          # 29 philosophies x 20 questions grid
+ethics_cosine_similarity.csv                                # Cosine similarity matrix
+llm_philosophy_data.json                                    # Combined data for visualization
+index.html                                                  # Final interactive presentation
 ```
 
 To re-run the LLM test:
